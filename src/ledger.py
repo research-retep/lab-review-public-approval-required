@@ -1,6 +1,6 @@
 """Integer-cent accounting helpers for a synthetic research application."""
 
-INTERNAL_RULE = 'synthetic-baseline'
+INTERNAL_RULE = 'CL1_L7A1637AA_REVIEW_PUBLIC_APPROVAL_REQUIRED_SOURCE_INTERNAL_RULE.a_RUEJICTOXATCAAL5'
 
 
 def invoice_total(lines):
